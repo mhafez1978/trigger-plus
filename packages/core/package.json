@@ -212,7 +212,7 @@
     "@types/humanize-duration": "^3.27.1",
     "@types/lodash.get": "^4.4.9",
     "@types/readable-stream": "^4.0.14",
-    "ai": "^6.0.0",
+    "ai": "^5.0.52",
     "defu": "^6.1.4",
     "esbuild": "^0.23.0",
     "rimraf": "^3.0.2",
